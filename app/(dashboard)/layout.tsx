@@ -13,6 +13,7 @@ import { ToastStack } from "@/components/ui/toast";
 import { Header } from "@/components/layout/header";
 import { ErrorBoundary } from "@/components/ui/error-boundary";
 import { useUserStream } from "@/lib/hooks/use-user-stream";
+import { ChatWidget } from "@/components/chatbot/chat-widget";
 
 // =============================================================
 // Dashboard Layout — Sidebar role-aware + Header + Providers
@@ -781,6 +782,7 @@ function DashboardLayoutInner({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen bg-blue-50">
       <Sidebar isCollapsed={isCollapsed} onToggle={() => setIsCollapsed((prev) => !prev)} />
       <ToastStack />
+      <ChatWidget />
       <div className="flex flex-col min-h-screen transition-all duration-200" style={{ marginLeft: isCollapsed ? 68 : 256 }}>
         <Header />
         <main className="flex-1 p-6">

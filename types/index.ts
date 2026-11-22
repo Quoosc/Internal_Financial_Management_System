@@ -19,3 +19,4 @@ export * from "./accountant";
 export * from "./admin";
 export * from "./dashboard";
 export * from "./ai";
+export * from "./chatbot";
